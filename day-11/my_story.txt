@@ -1,0 +1,4 @@
+I want to build strong problem-solving habits with Python.
+I want to write clean and easy-to-read scripts for daily tasks.
+I want to gain confidence in working with data and files.
+2026-07-22
