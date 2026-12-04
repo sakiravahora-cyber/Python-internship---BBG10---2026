@@ -9,18 +9,18 @@ Project type: Web scraping and web application
 The application collects course listings from a small set of supported sources and presents course titles, categories, durations, prices, and source links in one searchable place. Each item should show when it was checked because course availability and prices can change.
 
 ## Main features:
-Collect listings from configured public pages or feeds.
-Extract title, provider, category, duration, price text, and course URL.
-Normalize records and remove duplicates from repeated checks.
-Search and filter by category, duration, price, or provider.
-Show the source and last-checked time for each course.
+- Collect listings from configured public pages or feeds.
+- Extract title, provider, category, duration, price text, and course URL.
+- Normalize records and remove duplicates from repeated checks.
+- Search and filter by category, duration, price, or provider.
+- Show the source and last-checked time for each course.
 
 ## other features:
-Collect listings from configured public pages or feeds.  
-Extract title, provider, category, duration, price text, and course URL.  
-Normalize records and remove duplicates from repeated checks.  
-Search and filter by category, duration, price, or provider.  
-Show the source and last-checked time for each course.
+- Keep existing saved courses and show a clear error/status message if a source page fails to load or its HTML layout changes.
+- Avoid guessing unclear prices or durations — keep them as listed or mark them as not specified.
+- Provide a manual refresh option to update listings and record check timestamps for data freshness.
+- Support keyword/topic search alongside filters and include a clear/reset option to view all courses again.
+- Link each course to its original source page so users can verify final details and compare options easily.
 
 ## Research
 An online course aggregator is a search-and-discovery platform that indexes educational content from multiple universities, MOOC platforms, and independent providers into a single searchable catalog. Rather than hosting courses directly, pure aggregators help learners compare pricing, reviews, duration, and certification options across the web.
@@ -37,3 +37,13 @@ Saves time for learners: Instead of opening multiple websites one by one, users 
 Cleaner data for filtering: Normalizing messy text (like different price or duration formats) makes search and filters work smoothly.
 Easy to expand later: Keeping source rules and cleaning steps organized makes it easy to add more sources or features later without rewriting everything.
 Good portfolio & learning value: Combines real-world data collection, data cleaning, deduplication, and web UI skills in one complete project.
+
+## References
+
+1.From youtube:
+https://youtu.be/uufDGjTuq34?si=6OeKApLpIDXVDGs2
+https://youtu.be/XVv6mJpFOb0?si=tDjvmFoTe1bpdkmi
+
+2.From github:
+https://github.com/aravind-selvam/course_web_scrapping?hl=en-US
+https://github.com/RoshanSharma7/Web-Scraping?hl=en-US
