@@ -41,9 +41,13 @@ Good portfolio & learning value: Combines real-world data collection, data clean
 ## References
 
 1.From youtube:
+(I)Web Scraping Tutorial using Python and BeautifulSoup in Hindi (CodeWithHarry)
 https://youtu.be/uufDGjTuq34?si=6OeKApLpIDXVDGs2
+(II)Web Scraping with Python - Beautiful Soup Crash Course (freeCodeCamp)
 https://youtu.be/XVv6mJpFOb0?si=tDjvmFoTe1bpdkmi
 
 2.From github:
+(I)Course Web Scraping with BeautifulSoup & Flask
 https://github.com/aravind-selvam/course_web_scrapping?hl=en-US
+(II)Web Scraping using Flask & BeautifulSoup
 https://github.com/RoshanSharma7/Web-Scraping?hl=en-US
